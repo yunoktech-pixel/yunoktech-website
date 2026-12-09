@@ -86,3 +86,4 @@ body.ad-qrbee .ad-play { color: #02130d; }
   .ad-qr { display: none; }
   .ad-more { grid-template-columns: 1fr; }
 }
+body.ad-reel   { --a1: #ff3d5a; --a2: #ff7a59; --a3: #ffc24b; --yt-bg: #0a0507; --yt-bg-2: #14080c; --yt-panel: rgba(34,12,18,.66); --yt-line: rgba(255,61,90,.16); }
