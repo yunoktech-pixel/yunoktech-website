@@ -174,14 +174,14 @@ def nav(p):
         <img src="{p}assets/logo.png" alt="Yunok Tech Logo" width="40" height="40">
         <span class="nav-logo-text">Yunok<span>Tech</span></span>
       </a>
-      <ul class="nav-links" role="list"><li><a href="{p}index.html">Home</a></li><li><a href="{p}apps.html">Apps</a></li><li><a href="{p}services.html">Services</a></li><li><a href="{p}course.html">Course</a></li><li><a href="{p}android/index.html" class="active" aria-current="page">Android</a></li><li><a href="{p}blog.html">Blog</a></li><li><a href="{p}contact.html">Contact</a></li></ul>
+      <ul class="nav-links" role="list"><li><a href="{p}index.html">Home</a></li><li><a href="{p}apps.html">Apps</a></li><li><a href="{p}kids.html">Kids</a></li><li><a href="{p}services.html">Services</a></li><li><a href="{p}course.html">Course</a></li><li><a href="{p}android/index.html" class="active" aria-current="page">Android</a></li><li><a href="{p}blog.html">Blog</a></li><li><a href="{p}contact.html">Contact</a></li></ul>
       <div class="nav-cta"><a href="{p}course.html" class="btn btn-primary btn-sm">Android Course</a></div>
       <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span><span></span></button>
     </div>
   </div>
 </nav>
 <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile Navigation">
-  <a href="{p}index.html">🏠 Home</a><a href="{p}apps.html">📱 Apps</a><a href="{p}services.html">💼 App for Your Business</a><a href="{p}course.html">🎓 Android Course</a><a href="{p}android/index.html">🤖 Android Dev Blog</a><a href="{p}blog.html">📝 Blog</a><a href="{p}contact.html">✉️ Contact</a>
+  <a href="{p}index.html">🏠 Home</a><a href="{p}apps.html">📱 Apps</a><a href="{p}kids.html">🧸 Kids</a><a href="{p}services.html">💼 App for Your Business</a><a href="{p}course.html">🎓 Android Course</a><a href="{p}android/index.html">🤖 Android Dev Blog</a><a href="{p}blog.html">📝 Blog</a><a href="{p}contact.html">✉️ Contact</a>
 </nav>'''
 
 
