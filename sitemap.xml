@@ -7,15 +7,65 @@
   <!-- Home Page -->
   <url>
     <loc>https://yunoktech.com/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+
+  <!-- Service Pages -->
+  <url>
+    <loc>https://yunoktech.com/business-setup.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://yunoktech.com/website-development.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://yunoktech.com/app-development.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://yunoktech.com/digital-marketing.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://yunoktech.com/reel-packages.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://yunoktech.com/ai-automation.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://yunoktech.com/learn-ai.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://yunoktech.com/coaching.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
 
   <!-- Apps Page -->
   <url>
     <loc>https://yunoktech.com/apps.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -55,7 +105,7 @@
   <!-- Kids Corner Hub -->
   <url>
     <loc>https://yunoktech.com/kids.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -95,7 +145,7 @@
   <!-- Games Hub Page -->
   <url>
     <loc>https://yunoktech.com/games.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -127,7 +177,7 @@
   <!-- Blog Page -->
   <url>
     <loc>https://yunoktech.com/blog.html</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -247,7 +297,7 @@
   <!-- App & Website Development Services -->
   <url>
     <loc>https://yunoktech.com/services.html</loc>
-    <lastmod>2026-10-07</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -255,7 +305,7 @@
   <!-- Android Kotlin & Jetpack Compose Course -->
   <url>
     <loc>https://yunoktech.com/course.html</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -263,7 +313,7 @@
   <!-- Blog Article: how-to-recover-deleted-notifications-android -->
   <url>
     <loc>https://yunoktech.com/blog/how-to-recover-deleted-notifications-android/</loc>
-    <lastmod>2026-09-22</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -271,7 +321,7 @@
   <!-- Blog Article: see-deleted-messages-notification-history-android -->
   <url>
     <loc>https://yunoktech.com/blog/see-deleted-messages-notification-history-android/</loc>
-    <lastmod>2026-09-29</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -279,7 +329,7 @@
   <!-- Blog Article: benefits-of-reading-hanuman-chalisa-daily -->
   <url>
     <loc>https://yunoktech.com/blog/benefits-of-reading-hanuman-chalisa-daily/</loc>
-    <lastmod>2026-09-15</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -287,7 +337,7 @@
   <!-- Blog Article: hanuman-puja-vidhi-tuesday-saturday -->
   <url>
     <loc>https://yunoktech.com/blog/hanuman-puja-vidhi-tuesday-saturday/</loc>
-    <lastmod>2026-10-03</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -295,7 +345,7 @@
   <!-- Blog Article: best-4k-wallpaper-app-android-2026 -->
   <url>
     <loc>https://yunoktech.com/blog/best-4k-wallpaper-app-android-2026/</loc>
-    <lastmod>2026-09-18</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -303,85 +353,85 @@
   <!-- Blog Article: matching-lock-home-screen-wallpapers-android -->
   <url>
     <loc>https://yunoktech.com/blog/matching-lock-home-screen-wallpapers-android/</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://yunoktech.com/blog/how-to-play-ludo-rules-tips/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://yunoktech.com/blog/snake-game-tips-high-score/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://yunoktech.com/blog/word-puzzle-game-tips/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://yunoktech.com/blog/how-to-play-sudoku-beginners-guide/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://yunoktech.com/blog/how-to-scan-qr-code-android/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://yunoktech.com/blog/how-to-teach-kids-to-write-abc-tracing/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://yunoktech.com/blog/best-learning-games-for-kids-android/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://yunoktech.com/blog/healthy-screen-time-for-toddlers-preschoolers/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://yunoktech.com/blog/coloring-pages-for-kids-benefits/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://yunoktech.com/blog/teach-kids-numbers-counting-1-to-100/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://yunoktech.com/blog/split-long-video-into-reels-android/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://yunoktech.com/blog/remove-background-from-photo-android/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://yunoktech.com/blog/om-namah-shivaya-mantra-jaap-108/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -389,7 +439,7 @@
   <!-- Local landing page: Android Training in Chandigarh / Mohali / Tricity -->
   <url>
     <loc>https://yunoktech.com/android-training-chandigarh-mohali.html</loc>
-    <lastmod>2026-10-06</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>

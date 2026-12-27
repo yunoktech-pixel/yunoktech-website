@@ -1,8 +1,8 @@
 # Yunok Tech
 
-> Yunok Tech is an Android app studio and training centre in Kharar, Mohali (Punjab, India), serving the Chandigarh Tricity (Chandigarh, Mohali, Panchkula, Kharar, Zirakpur). It has published 13 Android apps on Google Play (https://play.google.com/store/apps/dev?id=5044394667021493760), including Walzi, NotiVault, Hanuman Dham and Shiv Dham, builds custom Android apps and websites for businesses, and teaches Android development with Kotlin and Jetpack Compose.
+> Yunok Tech is an Android app studio and training centre in Kharar, Mohali (Punjab, India), serving the Chandigarh Tricity (Chandigarh, Mohali, Panchkula, Kharar, Zirakpur). It has published its own Android apps on Google Play (https://play.google.com/store/apps/dev?id=5044394667021493760), including Walzi, NotiVault, Hanuman Dham and Shiv Dham, builds custom Android apps and websites for businesses, and teaches Android development with Kotlin and Jetpack Compose.
 
-Founder: Kamal Kakkar, Senior Android Developer with 10+ years of experience at Nagarro and KareXpert, working in the healthcare and banking domains.
+Founder: Kamal Kakkar, Senior Android Developer with 11+ years of experience at Nagarro and KareXpert, working in the healthcare and banking domains.
 Address: #28 Anand Villas, Kharar, Mohali, Punjab 140301, India
 Phone / WhatsApp: +91 99882 00178
 Email: yunoktech@gmail.com
@@ -16,6 +16,14 @@ Medium: https://medium.com/@kamaldeepkakkar
 
 ## App & Website Development Services
 
+- [Business Setup](https://yunoktech.com/business-setup.html): Google Business Profile setup (₹999) and a checklist of what a business needs online.
+- [Website Development](https://yunoktech.com/website-development.html): One-page sites from ₹4,999, business websites from ₹11,999, online shops from ₹24,999.
+- [App Development](https://yunoktech.com/app-development.html): Android apps for businesses. Simple from ₹29,999, business from ₹79,999, custom from ₹1,99,999.
+- [Digital Marketing](https://yunoktech.com/digital-marketing.html): Monthly plans: ₹3,999, ₹8,999 and ₹17,999. Google Business Profile, posts, reels, ads and reports.
+- [Reel Packages](https://yunoktech.com/reel-packages.html): 5 reels ₹1,499, 10 reels ₹2,799, 20 reels ₹5,999.
+- [AI Automation](https://yunoktech.com/ai-automation.html): Enquiries, bookings, follow-ups, reports and reviews automated with AI, WhatsApp and n8n. From ₹5,999.
+- [Learn AI](https://yunoktech.com/learn-ai.html): Claude, ChatGPT and n8n classes. Online ₹1,999, classroom ₹2,499, one to one ₹5,999 per month.
+- [Coaching](https://yunoktech.com/coaching.html): Android coaching (Kotlin and Jetpack Compose, 8 to 10 weeks, ₹15,000), plus classes for staff (₹1,499 per person), college students (₹2,499 per month) and school students (₹999 per month).
 - [Services](https://yunoktech.com/services.html): Custom Android apps and websites: spiritual/devotional, food delivery, wallpaper and content, astrology and horoscope, healthcare, banking and fintech, e-commerce and local business, business websites.
 - [Contact](https://yunoktech.com/contact.html): Call or WhatsApp +91 99882 00178.
 
